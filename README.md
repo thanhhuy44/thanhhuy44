@@ -23,3 +23,4 @@ GitHub template for fullstack TanStack Start apps: React 19, typed oRPC API, Dri
 - LinkedIn: [linkedin.com/in/huy-thanh-b69679196](https://www.linkedin.com/in/huy-thanh-b69679196/)
 - Email: [huy44.work@gmail.com](mailto:huy44.work@gmail.com)
 - GitHub: [github.com/thanhhuy44](https://github.com/thanhhuy44)
+- Upwork: [Upwork profile](https://www.upwork.com/freelancers/~01642acc2b533270f8)
